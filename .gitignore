@@ -1,0 +1,24 @@
+# Ignore semua file secara default
+*
+
+# Izinkan traversal folder agar file .md di dalam subfolder tetap terbaca
+!*/
+
+# Izinkan file .gitignore dan semua file Markdown (.md)
+!.gitignore
+!*.md
+
+# Abaikan dotfile/folder tersembunyi & file lokal tertentu
+.*
+!.gitignore
+CLAUDE.local.md
+
+# Abaikan file dokumentasi bahasa asing / bawaan upstream
+CONTRIBUTING.md
+README-fa-ir.md
+README-ja.md
+README-ko.md
+README-pt_BR.md
+README-th.md
+README-zh.md
+README-zh_TW.md
